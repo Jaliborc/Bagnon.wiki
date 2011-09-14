@@ -14,7 +14,7 @@ To do so, open up a Bagnon frame, and click the player selector button (the icon
 
 ![Click to remove the character data](http://tullamods.googlecode.com/svn/images/bagnon_remove_character.png)
 
-## How to disable the Bagnon's guild bank?
+## How do I disable Bagnon's guild bank?
 1. Go to the character selection screen (the one that shows up after entering your account name and password or after logging out a character).
 2. Click on the "Addons" button on the lower left corner of your screen
 3. Look for "Bagnon GuildBank" option and uncheck it
