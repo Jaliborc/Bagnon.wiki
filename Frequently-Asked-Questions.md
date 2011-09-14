@@ -14,6 +14,11 @@ To do so, open up a Bagnon frame, and click the player selector button (the icon
 
 ![Click to remove the character data](http://tullamods.googlecode.com/svn/images/bagnon_remove_character.png)
 
+## How to disable the Bagnon's guild bank?
+1. Go to the character selection screen (the one that shows up after entering your account name and password or after logging out a character).
+2. Click on the "Addons" button on the lower left corner of your screen
+3. Look for "Bagnon GuildBank" option and uncheck it
+
 ## Can you add tracking items in the mailbox?
 We do not have no plans on implementing support. If you want that kind of information, you should probably check out an addon that stores more information about your characters, such as [Armory](http://www.wowinterface.com/downloads/info7952-Armory.html) or [Altoholic](http://www.wowinterface.com/downloads/info8533-Altoholic.html).
 
