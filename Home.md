@@ -1,2 +1,2 @@
-[[Frequently Asked Questions]]
-[[Search Syntax]]
+* [[Frequently Asked Questions]]
+* [[Search Syntax]]
