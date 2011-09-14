@@ -5,8 +5,9 @@
     When you have no other plugins, CurrencyTracker should show right up, otherwise you'll have to click a few times until you see either your tracked currencies or just the text "CurrencyTracker". If the latter shows up, just click the text and mark your currencies you want to watch.
 
 ## How do I disable Bagnon's guild bank?
-* **Short answer:** Disable _Bagnon GuildBank_
-* **Long answer:** Go to the character selection screen (the one that shows up after entering your account name and password or after logging out a character). Click on the "Addons" button on the lower left corner of your screen. Look for "Bagnon GuildBank" option and uncheck it
+1. Go to the character selection screen (the one that shows up after entering your account name and password or after logging out a character).
+2. Click on the "Addons" button on the lower left corner of your screen.
+3. Look for "Bagnon GuildBank" option and uncheck it
 
 ## Items are disappearing when I put them in my bank/bags!
 Make sure that you have not accidentally hidden a bag from within Bagnon's windows.
