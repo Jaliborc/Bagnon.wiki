@@ -15,7 +15,7 @@ To do so, open up a Bagnon frame, and click the player selector button (the icon
 ![Click to remove the character data](http://tullamods.googlecode.com/svn/images/bagnon_remove_character.png)
 
 ## Can you add tracking items in the mailbox?
-We do not have no plans on implementing support. If you want that kind of information, you should probably check out an addon that stores more information about your characters, like the Armory](http://www.wowinterface.com/downloads/info7952-Armory.html]), or [Altoholic](http://www.wowinterface.com/downloads/info8533-Altoholic.html).
+We do not have no plans on implementing support. If you want that kind of information, you should probably check out an addon that stores more information about your characters, such as [Armory](http://www.wowinterface.com/downloads/info7952-Armory.html) or [Altoholic](http://www.wowinterface.com/downloads/info8533-Altoholic.html).
 
 ## Can you add item sorting?
 We do not have plans on implementing item sorting. However, Bagnon works perfectly fine with other add ons such as [BankStack](http://www.wowinterface.com/downloads/info7761-BankStack.html).
