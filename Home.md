@@ -1,1 +1,2 @@
-Welcome to the Bagnon wiki!
+[[Frequently Asked Questions]]
+[[Search Syntax]]
