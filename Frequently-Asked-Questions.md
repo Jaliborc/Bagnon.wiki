@@ -10,6 +10,6 @@ Make sure that you have not accidentally hidden a bag from within Bagnon's windo
 ## I deleted a character, but his or her items are still showing up in Bagnon's listing.
 Bagnon does not really know when you remove a character or transferred it to other server, so you need to delete that character's information manually.
 
-To do so, open up a Bagnon frame, and click the player selector button (the icon in the top left of the window that latches your character race and gender). From there, you can select and delete information about any character that you're not currently logged onto.
+To do so, open up a Bagnon frame, and click the player selector button (the icon in the top left of the window that matches your character race and gender). From there, you can select and delete information about any character that you're not currently logged onto.
 
 ![Click to remove the character data](http://tullamods.googlecode.com/svn/images/bagnon_remove_character.png)
