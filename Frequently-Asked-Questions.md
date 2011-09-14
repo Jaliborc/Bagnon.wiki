@@ -13,3 +13,9 @@ Bagnon does not really know when you remove a character or transferred it to oth
 To do so, open up a Bagnon frame, and click the player selector button (the icon in the top left of the window that matches your character race and gender). From there, you can select and delete information about any character that you're not currently logged onto.
 
 ![Click to remove the character data](http://tullamods.googlecode.com/svn/images/bagnon_remove_character.png)
+
+## Can you add tracking items in the mailbox?
+We do not have no plans on implementing support. If you want that kind of information, you should probably check out an addon that stores more information about your characters, like the [http://www.wowinterface.com/downloads/info7952-Armory.html](Armory), or [http://www.wowinterface.com/downloads/info8533-Altoholic.html](Altoholic).
+
+## Can you add item sorting?
+We do not have plans on implementing item sorting. However, Bagnon works perfectly fine with other add ons such as [http://www.wowinterface.com/downloads/info7761-BankStack.html](BankStack).
