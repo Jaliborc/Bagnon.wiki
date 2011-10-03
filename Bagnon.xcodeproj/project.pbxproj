@@ -1,0 +1,73 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXFileReference section */
+		7942A1091439FE06003B0A76 /* Frequently-Asked-Questions.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Frequently-Asked-Questions.md"; sourceTree = "<group>"; };
+		7942A10A1439FE06003B0A76 /* Search-Syntax.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Search-Syntax.md"; sourceTree = "<group>"; };
+		7942A110143A01DC003B0A76 /* Images */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Images; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		7942A0FD1439FBA2003B0A76 = {
+			isa = PBXGroup;
+			children = (
+				7942A1091439FE06003B0A76 /* Frequently-Asked-Questions.md */,
+				7942A10A1439FE06003B0A76 /* Search-Syntax.md */,
+				7942A110143A01DC003B0A76 /* Images */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXProject section */
+		7942A0FF1439FBA2003B0A76 /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = 7942A1021439FBA2003B0A76 /* Build configuration list for PBXProject "Bagnon" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 7942A0FD1439FBA2003B0A76;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+			);
+		};
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+		7942A1041439FBA2003B0A76 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		7942A1051439FBA2003B0A76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7942A1021439FBA2003B0A76 /* Build configuration list for PBXProject "Bagnon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7942A1041439FBA2003B0A76 /* Debug */,
+				7942A1051439FBA2003B0A76 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7942A0FF1439FBA2003B0A76 /* Project object */;
+}
