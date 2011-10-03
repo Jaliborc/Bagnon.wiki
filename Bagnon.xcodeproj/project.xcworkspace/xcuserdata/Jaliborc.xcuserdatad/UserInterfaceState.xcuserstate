@@ -829,9 +829,9 @@
 		<string>PrimaryDocumentVisibleCharacterRange</string>
 		<string>HideAllIssues</string>
 		<string>PrimaryDocumentSelectedCharacterRange</string>
-		<real>339345555.47826302</real>
-		<string>{0, 2546}</string>
-		<string>{619, 0}</string>
+		<real>339346213.85434902</real>
+		<string>{0, 2550}</string>
+		<string>{1834, 0}</string>
 		<integer>0</integer>
 		<dict>
 			<key>$class</key>
@@ -960,11 +960,11 @@
 				</dict>
 				<dict>
 					<key>CF$UID</key>
-					<integer>256</integer>
+					<integer>254</integer>
 				</dict>
 				<dict>
 					<key>CF$UID</key>
-					<integer>257</integer>
+					<integer>255</integer>
 				</dict>
 				<dict>
 					<key>CF$UID</key>
@@ -1061,7 +1061,7 @@
 				</dict>
 				<dict>
 					<key>CF$UID</key>
-					<integer>247</integer>
+					<integer>245</integer>
 				</dict>
 				<dict>
 					<key>CF$UID</key>
@@ -1816,9 +1816,9 @@
 				</dict>
 			</array>
 		</dict>
-		<real>339345555.47907001</real>
-		<string>{0, 2546}</string>
-		<string>{619, 0}</string>
+		<real>339346213.85551399</real>
+		<string>{0, 2550}</string>
+		<string>{1834, 0}</string>
 		<dict>
 			<key>$class</key>
 			<dict>
@@ -2511,10 +2511,6 @@
 					<key>CF$UID</key>
 					<integer>243</integer>
 				</dict>
-				<dict>
-					<key>CF$UID</key>
-					<integer>245</integer>
-				</dict>
 			</array>
 		</dict>
 		<dict>
@@ -2536,25 +2532,6 @@
 			<key>$class</key>
 			<dict>
 				<key>CF$UID</key>
-				<integer>48</integer>
-			</dict>
-			<key>NS.objects</key>
-			<array>
-				<dict>
-					<key>CF$UID</key>
-					<integer>244</integer>
-				</dict>
-				<dict>
-					<key>CF$UID</key>
-					<integer>246</integer>
-				</dict>
-			</array>
-		</dict>
-		<string>New Group</string>
-		<dict>
-			<key>$class</key>
-			<dict>
-				<key>CF$UID</key>
 				<integer>34</integer>
 			</dict>
 			<key>NS.keys</key>
@@ -2568,7 +2545,7 @@
 			<array>
 				<dict>
 					<key>CF$UID</key>
-					<integer>248</integer>
+					<integer>246</integer>
 				</dict>
 			</array>
 		</dict>
@@ -2582,15 +2559,15 @@
 			<array>
 				<dict>
 					<key>CF$UID</key>
+					<integer>247</integer>
+				</dict>
+				<dict>
+					<key>CF$UID</key>
 					<integer>249</integer>
 				</dict>
 				<dict>
 					<key>CF$UID</key>
 					<integer>251</integer>
-				</dict>
-				<dict>
-					<key>CF$UID</key>
-					<integer>253</integer>
 				</dict>
 			</array>
 		</dict>
@@ -2619,7 +2596,7 @@
 				</dict>
 				<dict>
 					<key>CF$UID</key>
-					<integer>250</integer>
+					<integer>248</integer>
 				</dict>
 			</array>
 		</dict>
@@ -2649,7 +2626,7 @@
 				</dict>
 				<dict>
 					<key>CF$UID</key>
-					<integer>252</integer>
+					<integer>250</integer>
 				</dict>
 			</array>
 		</dict>
@@ -2675,11 +2652,11 @@
 			<array>
 				<dict>
 					<key>CF$UID</key>
-					<integer>254</integer>
+					<integer>252</integer>
 				</dict>
 				<dict>
 					<key>CF$UID</key>
-					<integer>255</integer>
+					<integer>253</integer>
 				</dict>
 			</array>
 		</dict>
