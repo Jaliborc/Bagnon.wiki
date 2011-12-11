@@ -1,3 +1,7 @@
+## What has happened to Bagnon Forever and Tooltips? Oh god!
+* **Short answer:** _Forever_ has been replaced by BagBrother, while _Tooltips_ has been included in Bagnon itself.
+* **Long answer:** Relax. No one has taken your precious features. Now Bagnon comes with BagBrother, a caching system shared with Combuctor, and supports other caching systems, such as [Armory](http://www.curse.com/addons/wow/armory) and [BagSync](http://www.curse.com/addons/wow/bagsync). A new option to enable the tooltip counts has been added to Bagnon's general configuration, but it will disable itself if the user is using a caching system besides BagBrother (as they have that feature as well).
+
 ## How do I display tokens?
 * **Short answer:** Install [Currency Tracker](http://www.wowinterface.com/downloads/info13001-CurrencyTracker.html)
 * **Long answer:** In Bagnon's options menu, you need to have the option "Enable databroker frame" ticked. If that is enabled, you should see an area looking like "< >" on the lower end of the bag window, next to the money display. Those "< >" are arrows on which you can click to cycle through your Broker plugins, like CurrencyTracker.
