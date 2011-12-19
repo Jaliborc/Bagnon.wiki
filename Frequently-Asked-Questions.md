@@ -9,7 +9,9 @@
     When you have no other plugins, CurrencyTracker should show right up, otherwise you'll have to click a few times until you see either your tracked currencies or just the text "CurrencyTracker". If the latter shows up, just click the text and mark your currencies you want to watch.
 
 ## How do I disable the item counts in tooltips?
-Go to _Interface Options_ -> _Bagnon_ -> _General_ and uncheck the _Enable tooltip item count_ option.
+1. Open the _Game Menu_ (press _esc_)
+1. Go to the _Interface Options_ -> _Addons_ -> _Bagnon_ -> _General_
+2. Look for an _Enable tooltip item count_ option and uncheck it
 
 ## How do I disable Bagnon's guild bank?
 1. Go to the character selection screen (the one that shows up after entering your account name and password or after logging out a character).
