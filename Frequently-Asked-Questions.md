@@ -19,7 +19,7 @@
 3. Look for "Bagnon GuildBank" option and uncheck it
 
 ## The search syntax has stopped working!
-The search syntax has changed recently. For instance, searching by level 30 should be written has `lvl:30`, instead of `ilvl:30`, or simply `30`. Details about the syntax can be found at [this page](https://github.com/Jaliborc/LibItemSearch-1.0/wiki/Search-Syntax).
+The search syntax has changed recently. For instance, searching by level 30 should be written has `lvl:30` (or simply `30`), instead of `ilvl:30`. Details about the syntax can be found at [this page](https://github.com/Jaliborc/LibItemSearch-1.0/wiki/Search-Syntax).
 
 
 ## Items are disappearing when I put them in my bank/bags!
