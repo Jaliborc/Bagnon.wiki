@@ -34,6 +34,9 @@ To do so, open up a Bagnon frame, and click the player selector button (the icon
 
 > ![Click to remove the character data](https://github.com/tullamods/Bagnon/wiki/Images/bagnon_remove_character.png)
 
+## Can you add void storage support?
+Yes. Working on it.
+
 ## Can you add tracking items in the mailbox?
 We do not have no plans on implementing support. If you want that kind of information, you should probably check out an addon that stores more information about your characters, such as [Armory](http://www.wowinterface.com/downloads/info7952-Armory.html) or [Altoholic](http://www.wowinterface.com/downloads/info8533-Altoholic.html).
 
