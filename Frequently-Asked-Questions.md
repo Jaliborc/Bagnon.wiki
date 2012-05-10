@@ -13,10 +13,10 @@
 1. Go to the _Interface Options_ -> _Addons_ -> _Bagnon_ -> _General_
 2. Look for an _Enable tooltip item count_ option and uncheck it
 
-## How do I disable Bagnon's guild bank?
+## How do I disable Bagnon's guild bank or void storage?
 1. Go to the character selection screen (the one that shows up after entering your account name and password or after logging out a character).
 2. Click on the "Addons" button on the lower left corner of your screen.
-3. Look for "Bagnon GuildBank" option and uncheck it
+3. Look for "Bagnon GuildBank" or "Bagnon VoidStorage" option and uncheck it
 
 ## The search syntax has stopped working!
 The search syntax has changed recently. For instance, searching by level 30 should be written has `lvl:30` (or simply `30`), instead of `ilvl:30`. Details about the syntax can be found [here](https://github.com/Jaliborc/LibItemSearch-1.0/wiki/Search-Syntax).
