@@ -4,6 +4,12 @@
     
     When you have no other plugins, CurrencyTracker should show right up, otherwise you'll have to click a few times until you see either your tracked currencies or just the text "CurrencyTracker". If the latter shows up, just click the text and mark your currencies you want to watch.
 
+## How do I deposit items in the void storage?
+1. Make sure you are at the void storage.
+2. Right-click the items from your inventory you want to deposit.
+3. Click on the "Transfer" button at the lower right corner of the void storage window.
+4. A confirmation popup will appear. Confirm your deposit.
+
 ## How do I disable Bagnon's guild bank or void storage?
 1. Go to the character selection screen (the one that shows up after entering your account name and password or after logging out a character).
 2. Click on the "Addons" button on the lower left corner of your screen.
