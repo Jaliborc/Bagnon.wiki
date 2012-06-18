@@ -6,7 +6,7 @@
 
 ## How do I deposit items in the void storage?
 1. Make sure you are at the void storage.
-2. Right-click the items from your inventory you want to deposit.
+2. Right-click on the items from your inventory you want to deposit.
 3. Click on the "Transfer" button at the lower right corner of the void storage window.
 4. A confirmation popup will appear. Confirm your deposit.
 
