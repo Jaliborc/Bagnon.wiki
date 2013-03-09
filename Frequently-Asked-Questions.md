@@ -1,3 +1,10 @@
+## I cannot see the items at the bank or other characters!
+Make sure you have BagBrother enabled (comes packed with Bagnon).
+
+## How do I deposit/withdraw items from the void storage?
+1. Right click the items you want to move.
+2. Click the button at the bottom right of the window to transfer them.
+
 ## How do I display tokens?
 * **Short answer:** Install [Currency Tracker](http://www.wowinterface.com/downloads/info13001-CurrencyTracker.html)
 * **Long answer:** In Bagnon's options menu, you need to have the option "Enable databroker frame" ticked. If that is enabled, you should see an area looking like "< >" on the lower end of the bag window, next to the money display. Those "< >" are arrows on which you can click to cycle through your Broker plugins, like CurrencyTracker.
