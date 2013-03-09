@@ -1,5 +1,6 @@
 ## I cannot see the items at the bank or other characters!
-Make sure you have BagBrother enabled (comes packed with Bagnon).
+* **Short answer**: make sure you have BagBrother enabled (comes packed with Bagnon).
+* **Long answer**: BagBrother caches the items for offline view. Without it, Bagnon does not know what you have stored at your other characters or in the bank. If you cannot find it in the addons list, then something might went wrong with your installation. Try to uninstall and reinstall it **manually**.
 
 ## How do I deposit/withdraw items from the void storage?
 1. Right click the items you want to move.
