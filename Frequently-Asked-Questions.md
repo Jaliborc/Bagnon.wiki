@@ -39,14 +39,14 @@ The search syntax has changed recently. For instance, searching by level 30 shou
 ## Items are disappearing when I put them in my bank/bags!
 Make sure that you have not accidentally hidden a bag from within Bagnon's windows.
 
-> ![A bag is hidden](https://github.com/tullamods/Bagnon/wiki/Images/bagnon_show_bags.png)
+> ![A bag is hidden](https://github.com/tullamods/Bagnon/wiki/Images/show_bags.png)
 
 ## I deleted a character, but his or her items are still showing up in Bagnon's listing.
 Bagnon does not really know when you remove a character or transferred it to other server, so you need to delete that character's information manually.
 
 To do so, open up a Bagnon frame, and click the player selector button (the icon in the top left of the window that matches your character race and gender). From there, you can select and delete information about any character that you're not currently logged onto.
 
-> ![Click to remove the character data](https://github.com/tullamods/Bagnon/wiki/Images/bagnon_remove_character.png)
+> ![Click to remove the character data](https://github.com/tullamods/Bagnon/wiki/Images/remove_character.png)
 
 ## Can you add tracking items in the mailbox?
 We do not have plans on implementing support. If you want that kind of information, you should probably check out an addon that stores more information about your characters, such as [Armory](http://www.wowinterface.com/downloads/info7952-Armory.html) or [Altoholic](http://www.wowinterface.com/downloads/info8533-Altoholic.html).
