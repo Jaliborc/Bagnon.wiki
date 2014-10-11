@@ -10,6 +10,8 @@
 ## How do I deposit all reagents in the reagent bank?
 Right click on the reagent bank tab.
 
+> ![The reagent tab is next to the bank bag slots](https://github.com/tullamods/Bagnon/wiki/Images/reagent_tab.png)
+
 ## How do I display tokens?
 * **Short answer:** Install [Currency Tracker](http://www.wowinterface.com/downloads/info13001-CurrencyTracker.html)
 * **Long answer:** In Bagnon's options menu, you need to have the option "Enable databroker frame" ticked. If that is enabled, you should see an area looking like "< >" on the lower end of the bag window, next to the money display. Those "< >" are arrows on which you can click to cycle through your Broker plugins, like CurrencyTracker.
