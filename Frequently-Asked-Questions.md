@@ -8,9 +8,7 @@
 3. A confirmation popup will appear. Confirm your deposit.
 
 ## How do I deposit all reagents in the reagent bank?
-Right click on the reagent bank tab.
-
-> ![The reagent tab is next to the bank bag slots](https://github.com/tullamods/Bagnon/wiki/Images/reagent_tab.png)
+Right click on the sorting button at the top of the bank window.
 
 ## How do I display tokens?
 * **Short answer:** Install [Currency Tracker](http://www.wowinterface.com/downloads/info13001-CurrencyTracker.html)
@@ -28,13 +26,8 @@ Right click on the reagent bank tab.
 1. Go to the _Interface Options_ -> _Addons_ -> _Bagnon_ -> _General_
 2. Look for an _Enable tooltip item count_ option and uncheck it
 
-## What has happened to Bagnon Forever and Tooltips? Oh god!
-* **Short answer:** _Forever_ has been replaced by BagBrother, while _Tooltips_ has been included in Bagnon itself.
-* **Long answer:** Relax. No one has taken your precious features. Now Bagnon comes with BagBrother, a caching system shared with Combuctor, and supports other caching systems, such as [Armory](http://www.curse.com/addons/wow/armory) and [BagSync](http://www.curse.com/addons/wow/bagsync). A new option to enable the tooltip counts has been added to Bagnon's general configuration.
-
 ## The search syntax has stopped working!
 The search syntax has changed recently. For instance, searching by level 30 should be written has `lvl:30` (or simply `30`), instead of `ilvl:30`. Details about the syntax can be found [here](https://github.com/Jaliborc/LibItemSearch-1.0/wiki/Search-Syntax).
-
 
 ## Items are disappearing when I put them in my bank/bags!
 Make sure that you have not accidentally hidden a bag from within Bagnon's windows.
@@ -51,5 +44,6 @@ To do so, open up a Bagnon frame, and click the player selector button (the icon
 ## Can you add tracking items in the mailbox?
 We do not have plans on implementing support. If you want that kind of information, you should probably check out an addon that stores more information about your characters, such as [Armory](http://www.wowinterface.com/downloads/info7952-Armory.html) or [Altoholic](http://www.wowinterface.com/downloads/info8533-Altoholic.html).
 
-## Can you add item sorting?
-We do not have plans on implementing item sorting. However, Bagnon works perfectly fine with other add ons such as [BankStack](http://www.wowinterface.com/downloads/info7761-BankStack.html).
+## What has happened to Bagnon Forever and Tooltips?
+* **Short answer:** _Forever_ has been replaced by BagBrother, while _Tooltips_ has been included in Bagnon itself.
+* **Long answer:** Relax. No one has taken your precious features. Now Bagnon comes with BagBrother, a caching system shared with Combuctor, and supports other caching systems, such as [Armory](http://www.curse.com/addons/wow/armory) and [BagSync](http://www.curse.com/addons/wow/bagsync). A new option to enable the tooltip counts has been added to Bagnon's general configuration.
