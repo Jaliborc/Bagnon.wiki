@@ -1,6 +1,9 @@
 ## How do I hide/show the reagent bank?
 Click on the reagent bank slot icon. You can do the same with any other slot.
 
+## How do I sort items to the bottom of the window?
+Enable "Reverse slot ordering" at Bagnon frame options menu.
+
 ## I cannot see the items at the bank or other characters!
 * **Short answer**: make sure you have BagBrother enabled (comes packed with Bagnon).
 * **Long answer**: BagBrother caches the items for offline view. Without it, Bagnon does not know what you have stored at your other characters or in the bank. If you cannot find it in the addons list, then something might have gone wrong with your installation. Try to uninstall and reinstall it **manually**.
