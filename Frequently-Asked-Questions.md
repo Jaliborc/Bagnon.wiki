@@ -33,7 +33,7 @@ Right click on the sorting button at the top of the bank window.
 2. Look for an _Enable tooltip item count_ option and uncheck it
 
 ## The search syntax has stopped working!
-The search syntax has changed recently. For instance, searching by level 30 should be written has `lvl:30` (or simply `30`), instead of `ilvl:30`. Details about the syntax can be found [here](https://github.com/Jaliborc/LibItemSearch-1.0/wiki/Search-Syntax).
+The search syntax has changed recently. For instance, searching by level 30 should be written has `lvl:30` (or simply `30`), instead of `ilvl:30`. Details about the syntax can be found [here](https://github.com/Jaliborc/LibItemSearch-1.2/wiki/Search-Syntax).
 
 ## Items are disappearing when I put them in my bank/bags!
 Make sure that you have not accidentally hidden a bag from within Bagnon's windows.
