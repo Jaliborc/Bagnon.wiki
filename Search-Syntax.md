@@ -1,1 +1,1 @@
-Information relating the search syntax can now be found at the [LibItemSearch-1.0 Wiki](https://github.com/Jaliborc/LibItemSearch-1.0/wiki/Search-Syntax).
+Information relating the search syntax can now be found at the [LibItemSearch-1.2 Wiki](https://github.com/Jaliborc/LibItemSearch-1.2/wiki/Search-Syntax).
